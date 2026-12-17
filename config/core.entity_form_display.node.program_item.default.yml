@@ -16,6 +16,7 @@ dependencies:
     - path
     - scheduler
     - text
+    - text_with_summary
 id: node.program_item.default
 targetEntityType: node
 bundle: program_item
@@ -91,6 +92,11 @@ content:
   publish_on:
     type: datetime_timestamp_no_default
     weight: 6
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  simple_sitemap:
+    weight: 10
     region: content
     settings: {  }
     third_party_settings: {  }

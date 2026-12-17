@@ -10,7 +10,7 @@ dependencies:
     - filter.format.restricted_html
     - node.type.social_event
   module:
-    - text
+    - text_with_summary
 id: node.social_event.body
 field_name: body
 entity_type: node

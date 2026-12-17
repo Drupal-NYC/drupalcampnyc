@@ -12,7 +12,7 @@ dependencies:
   module:
     - empty_fields
     - entity_reference_revisions
-    - image
+    - svg_image
     - text
 id: paragraph.deck_hero.default
 targetEntityType: paragraph

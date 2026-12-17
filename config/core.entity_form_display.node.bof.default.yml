@@ -20,6 +20,7 @@ dependencies:
     - path
     - scheduler
     - text
+    - text_with_summary
 id: node.bof.default
 targetEntityType: node
 bundle: bof

@@ -5,6 +5,7 @@ dependencies:
   config:
     - field.field.node.blog_post.field_content
     - node.type.blog_post
+    - workflows.workflow.editorial
   module:
     - content_moderation
     - paragraphs
@@ -55,6 +56,11 @@ content:
   publish_on:
     type: datetime_timestamp_no_default
     weight: 7
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  simple_sitemap:
+    weight: 10
     region: content
     settings: {  }
     third_party_settings: {  }

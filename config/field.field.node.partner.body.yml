@@ -10,7 +10,7 @@ dependencies:
     - filter.format.restricted_html
     - node.type.partner
   module:
-    - text
+    - text_with_summary
 id: node.partner.body
 field_name: body
 entity_type: node
