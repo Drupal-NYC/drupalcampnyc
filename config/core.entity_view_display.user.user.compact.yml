@@ -145,6 +145,7 @@ content:
     weight: 0
     region: content
 hidden:
+  created: true
   field_dietary_intro: true
   field_interest_horizontal: true
   field_interest_vertical: true
