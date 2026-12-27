@@ -3237,27 +3237,29 @@
         },
         {
             "name": "drupal/gin",
-            "version": "5.0.16",
+            "version": "5.0.18",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/gin.git",
-                "reference": "5.0.16"
+                "reference": "5.0.18"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/gin-5.0.16.zip",
-                "reference": "5.0.16",
-                "shasum": "e6f6d582ccab1f3a5012afcd0a673a1ddaa67312"
+                "url": "https://ftp.drupal.org/files/projects/gin-5.0.18.zip",
+                "reference": "5.0.18",
+                "shasum": "1ac62c6d6048f0fd33452b5aec5e6c4520ff037c"
             },
             "require": {
-                "drupal/core": "^11.2",
-                "drupal/gin_toolbar": "^3.0"
+                "drupal/core": "^11.2"
+            },
+            "suggest": {
+                "drupal/gin_toolbar": "Only for sites that still use core's deprecated Toolbar module: Gin styling for the toolbar on pages rendered by a front-end theme other than Gin."
             },
             "type": "drupal-theme",
             "extra": {
                 "drupal": {
-                    "version": "5.0.16",
-                    "datestamp": "1791998634",
+                    "version": "5.0.18",
+                    "datestamp": "1798018547",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -3286,6 +3288,9 @@
             ],
             "description": "For a better Admin and Content Editor Experience.",
             "homepage": "https://www.drupal.org/project/gin",
+            "keywords": [
+                "Minimally maintained"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/gin",
                 "issues": "https://www.drupal.org/project/issues/gin"
@@ -3300,7 +3305,7 @@
                     "url": "https://paypal.me/saschaeggi"
                 }
             ],
-            "published-time": "2026-10-14T15:17:27+00:00"
+            "published-time": "2026-12-23T09:35:27+00:00"
         },
         {
             "name": "drupal/gin_toolbar",
