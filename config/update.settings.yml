@@ -10,4 +10,4 @@ fetch:
 notification:
   emails:
     - maintainers@drupalnyc.org
-  threshold: all
+  threshold: security
