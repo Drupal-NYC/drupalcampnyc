@@ -20,3 +20,4 @@ theme: {  }
 complete_list: {  }
 partial_list:
   - robotstxt.settings
+  - update.settings
