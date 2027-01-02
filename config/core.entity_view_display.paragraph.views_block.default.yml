@@ -19,11 +19,6 @@ content:
     settings:
       plugin_types:
         block: block
-        default: 0
-        page: 0
-        feed: 0
-        entity_browser: 0
-        attachment: 0
     third_party_settings:
       empty_fields:
         handler: ''

@@ -18,53 +18,20 @@ required: false
 translatable: false
 default_value:
   -
-    options:
-      limit: ''
+    target_uuid: 6d11e3ea-b910-44c4-8e44-a8135cbb958a
     display_id: block_tracks
     data: 'a:5:{s:5:"pager";N;s:6:"offset";N;s:5:"limit";s:0:"";s:5:"title";N;s:8:"argument";N;}'
-    target_uuid: 6d11e3ea-b910-44c4-8e44-a8135cbb958a
+    options:
+      limit: ''
 default_value_callback: ''
 settings:
   handler: 'default:view'
   handler_settings:
     target_bundles: null
-    auto_create: 0
+    auto_create: false
   plugin_types:
     block: block
-    default: 0
-    page: 0
-    feed: 0
-    entity_browser: 0
   preselect_views:
     taxonomy_term_teasers: taxonomy_term_teasers
-    block_content: 0
-    comment: 0
-    comments_recent: 0
-    content: 0
-    content_recent: 0
-    element_list_sessions: 0
-    element_list_sponsors: 0
-    files: 0
-    frontpage: 0
-    icon_browser: 0
-    media: 0
-    media_browser: 0
-    moderated_content: 0
-    redirect: 0
-    redirect_404: 0
-    scheduler_scheduled_content: 0
-    sponsors: 0
-    taxonomy_term: 0
-    user_admin_people: 0
-    user_special_views: 0
-    user_views: 0
-    watchdog: 0
-    who_s_new: 0
-    who_s_online: 0
-  enabled_settings:
-    pager: 0
-    offset: 0
-    limit: 0
-    title: 0
-    argument: 0
+  enabled_settings: {  }
 field_type: viewsreference
