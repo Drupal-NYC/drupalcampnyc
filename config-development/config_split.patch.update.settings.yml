@@ -1,0 +1,5 @@
+adding: {  }
+removing:
+  notification:
+    emails:
+      - maintainers@drupalnyc.org
